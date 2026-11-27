@@ -23,12 +23,9 @@ dist-ssr
 coverage
 
 # Environment
-.env
-.env.*
 !.env.example
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -39,3 +36,7 @@ coverage
 *.sw?
 
 CLAUDE.md
+
+# Scratch notes from calls. Not part of the app.
+temp/
+config.bat
