@@ -23,7 +23,6 @@ dist-ssr
 coverage
 
 # Environment
-.env
 !.env.example
 
 # Editor directories and files
